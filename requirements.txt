@@ -1,0 +1,11 @@
+torch
+torchvision
+flask
+pillow
+opencv-python
+pyngrok
+werkzeug
+scikit-learn
+statsmodels
+open_clip_torch
+transformers
